@@ -62,3 +62,4 @@ Turn on the kill switch the same day you install it, before you connect to anyth
 Protonvpn Plus Full is a product of Proton AG. This page is independent commentary on the Windows app and is not affiliated with or endorsed by the vendor. Features and server locations can change between releases.
 
 <!-- m:201c068957 -->
+
